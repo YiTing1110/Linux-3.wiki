@@ -5,8 +5,8 @@
 ```
 sudo yum install -y yum-utils
 sudo yum-config-manager \
-    --add-repo \
-    https://download.docker.com/linux/centos/docker-ce.repo
+--add-repo \
+https://download.docker.com/linux/centos/docker-ce.repo
 ```
 
 2. Install Docker Engine
@@ -39,6 +39,12 @@ sudo yum-config-manager \
 
 `docker ps -a` 查看 all containers
 
-`docker rm [Container ID (前三碼即可)]` 刪除 container
+`docker rm [Container ID (前三碼)]` 刪除 container
 
 `docker rm -f [Container ID]` 可刪除執行中的 container
+
+`docker rm -f [Container ID] `docker ps -a -q``
+
+`docker exec -it [Container ID (前三碼) bash]` 進入正在執行的容器
+
+# 

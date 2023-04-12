@@ -46,5 +46,3 @@ https://download.docker.com/linux/centos/docker-ce.repo
 `docker rm -f [Container ID] `docker ps -a -q``
 
 `docker exec -it [Container ID (前三碼) bash]` 進入正在執行的容器
-
-# 

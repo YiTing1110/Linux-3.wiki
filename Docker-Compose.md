@@ -1,4 +1,4 @@
-## 安裝
+# 安裝
 
 下載 stable release 的 docker-compose binary
 ```
@@ -14,4 +14,8 @@ chmod +x /usr/local/bin/docker-compose
 查看 docker-compose 版本
 ```
 docker-compose --version
+```
+
+```
+docker-compose ps
 ```

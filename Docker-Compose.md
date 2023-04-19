@@ -15,10 +15,6 @@ chmod +x /usr/local/bin/docker-compose
 docker-compose --version
 ```
 
-```
-docker-compose ps
-```
-
 關閉 docker-compose (關機前建議)
 ```
 docker-compose down

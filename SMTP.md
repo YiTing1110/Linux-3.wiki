@@ -2,7 +2,8 @@
 
 [https://security.google.com/settings/security/apppasswords?pli=1](https://security.google.com/settings/security/apppasswords?pli=1)
 
-`vim /etc/mail.rc`
+編輯 `/etc/mail.rc`
+
 ```
 set smtp-use-starttls
 set ssl-verify=ignore

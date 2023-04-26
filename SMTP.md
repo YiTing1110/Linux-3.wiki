@@ -1,8 +1,9 @@
-產生 Google 應用程式密碼
+1. 產生 Google 應用程式密碼
 
 [https://security.google.com/settings/security/apppasswords?pli=1](https://security.google.com/settings/security/apppasswords?pli=1)
-```
 
+`vim /etc/mail.rc`
+```
 set smtp-use-starttls
 set ssl-verify=ignore
 set nss-config-dir=/etc/pki/nssdb/

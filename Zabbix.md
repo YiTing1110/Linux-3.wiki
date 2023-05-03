@@ -26,4 +26,8 @@ quit;
 ```
 
 [https://www.zabbix.com/download?zabbix=5.0&os_distribution=centos&os_version=7&components=server_frontend_agent&db=mysql&ws=apache](https://www.zabbix.com/download?zabbix=5.0&os_distribution=centos&os_version=7&components=server_frontend_agent&db=mysql&ws=apache)
+
 ![zabbix](https://user-images.githubusercontent.com/79678010/234460582-97c53430-6fc7-424f-a214-f9e47f77bd1e.png)
+
+Admin
+password

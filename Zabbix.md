@@ -94,3 +94,26 @@ systemctl enable zabbix-server zabbix-agent httpd rh-php72-php-fpm
 
 ![zabbix-3](https://user-images.githubusercontent.com/79678010/236821819-f8814ffb-b026-4404-ad68-ffe3230e4165.png)
 
+Admin
+zabbix
+
+
+```
+yum install https://repo.zabbix.com/zabbix/5.0/rhel/7/x86_64/zabbix-release-5.0-1.el7.noarch.rpm
+```
+
+```
+yum install vim zabbix-agent zabbix-sender
+```
+
+`/etc/zabbix/zabbix_agentd.conf`
+
+```
+Server=192.168.56.116
+ServerActive=192.168.56.116
+Hostname=CentOS7-2
+```
+
+```
+systemctl restart zabbix-agent
+```

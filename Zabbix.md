@@ -106,14 +106,15 @@ yum install https://repo.zabbix.com/zabbix/5.0/rhel/7/x86_64/zabbix-release-5.0-
 yum install vim zabbix-agent zabbix-sender
 ```
 
-`/etc/zabbix/zabbix_agentd.conf`
+`vi /etc/zabbix/zabbix_agentd.conf`
 
 ```
-Server=192.168.56.116
-ServerActive=192.168.56.116
-Hostname=CentOS7-2
+Server=[Server IP]
+ServerActive=[Server IP]
+Hostname=[Client 主機名稱]
 ```
 
 ```
-systemctl restart zabbix-agent
+systemctl start zabbix-agent
+systemctl enable zabbix-agent
 ```

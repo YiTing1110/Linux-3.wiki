@@ -1,1 +1,1 @@
-Welcome to the Linux-3 wiki!
+Welcome to the Linux 課堂筆記!

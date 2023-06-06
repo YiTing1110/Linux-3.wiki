@@ -14,3 +14,6 @@
 
 [IPv6-2 (https://dynv6.com/users/sign_in)](https://dynv6.com/users/sign_in)
 
+![IPv6-3](https://github.com/YiTing1110/Linux-3/assets/79678010/ac5d4f49-74e2-43c9-9502-04fc6c9fcd77)
+
+![IPv6-4](https://github.com/YiTing1110/Linux-3/assets/79678010/3f27dfc6-98fa-4d4f-bf2d-cc6f10db67e5)

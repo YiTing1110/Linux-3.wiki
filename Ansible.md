@@ -18,7 +18,7 @@
 
 `ansible servers -m ping`
 
-`ansible servers --list-hosts 列出 servers 群組所管理的機器
+`ansible servers --list-hosts` 列出 servers 群組所管理的機器
 
 `ansible servers -m shell -a "echo hi > /tmp/a.txt"`
 

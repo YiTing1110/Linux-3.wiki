@@ -5,6 +5,8 @@
 2. 編輯 `/etc/mail.rc`
 
 ```
+...
+
 set smtp-use-starttls
 
 set ssl-verify=ignore

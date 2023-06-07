@@ -3,13 +3,13 @@
 1. Install yum-utils 並設置儲存庫
 
 ```
-sudo yum install -y yum-utils
-sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
+yum install -y yum-utils
+yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
 ```
 
 2. Install Docker Engine
 
-`sudo yum install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin`
+`yum install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin`
 
 # 開啟 docker
 
